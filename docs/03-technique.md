@@ -71,7 +71,7 @@ Quand la carte ne suit pas (WebGL 2 n'a pas de compute shaders), chaque effet re
 
 ## Tests et outillage
 
-- **150 tests** dans 63 fichiers, dont 142 joués dans le moteur avec un pilote automatique : durée d'une sortie, équité des boss, convois, ponts, avalanches, incendies, coopération, eau, menus, sauvegarde.
+- **203 tests** dans 90 fichiers, dont 192 joués dans le moteur avec un pilote automatique : durée d'une sortie, équité des boss, convois, ponts, avalanches, incendies, coopération, eau, menus, sauvegarde.
 - **Unity sans interface** : compilation, parties de test et captures en ligne de commande, y compris pendant que l'éditeur est ouvert ailleurs (copie miroir du projet).
 - **Rendu hors Unity** : un outil Python dessine un secteur sans lancer le moteur, pour juger un décor en quelques secondes.
 - **Builds en ligne de commande** : Windows, macOS et WebGL, avec le nom, la version et l'icône du jeu écrits avant chaque build.

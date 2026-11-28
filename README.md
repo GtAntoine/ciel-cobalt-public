@@ -22,21 +22,35 @@
 ---
 
 <div align="center">
-  <img src="./public/images/01-boss-barrage.jpg" alt="Le Verrou, boss mécanique agrippé à un barrage de 108 mètres" width="32%" />
-  <img src="./public/images/03-volcan.jpg" alt="Le chasseur survole un volcan dont la lave coule sur les dépôts" width="32%" />
+  <a href="./public/videos/bande-annonce-ciel-cobalt.mp4"><img src="./public/images/apercu-bande-annonce.gif" alt="Aperçu de la bande-annonce : les bombes sur la crête du barrage, l'eau jaillit de la brèche" width="72%" /></a>
+  <br/>
+  <sub>▶ <a href="./public/videos/bande-annonce-ciel-cobalt.mp4">Bande-annonce</a> (80 s, images du jeu au cadrage du jeu, 28/11/2026)</sub>
+</div>
+
+---
+
+<div align="center">
+  <img src="./public/images/01-boss-barrage.jpg" alt="Le Verrou, boss mécanique agrippé à la crête d'un barrage de 108 mètres" width="32%" />
+  <img src="./public/images/02-pont-qui-tombe.jpg" alt="Le Martin-pêcheur bombarde le convoi sur un pont de bois entre deux îles" width="32%" />
   <img src="./public/images/07-porte-avions.jpg" alt="Le porte-avions, boss final, sous le feu" width="32%" />
 </div>
 
 <div align="center">
-  <img src="./public/images/02-canyon.jpg" alt="Un canyon de roche rouge, une rivière au fond" width="32%" />
-  <img src="./public/images/04-base-en-morceaux.jpg" alt="Une base ennemie réduite en blocs après les bombes" width="32%" />
+  <img src="./public/images/10-le-barrage-cede.jpg" alt="Le Verrou saute, la brèche s'ouvre dans le barrage" width="32%" />
+  <img src="./public/images/04-narval.jpg" alt="Le Narval, colosse de l'Archipel, sous le feu du chasseur" width="32%" />
   <img src="./public/images/05-citadelle.jpg" alt="Une citadelle hérissée de canons dans les Hautes-Terres" width="32%" />
 </div>
 
 <div align="center">
-  <img src="./public/images/06-a-deux.jpg" alt="Deux hélicoptères en coopération au-dessus d'une île" width="32%" />
+  <img src="./public/images/06-a-deux.jpg" alt="La coopération : un chasseur et un hélicoptère, chacun sa trajectoire" width="32%" />
   <img src="./public/images/08-choix-de-module.jpg" alt="L'écran de choix d'un module parmi trois, avec raretés et contreparties" width="32%" />
-  <img src="./public/images/10-avalanche.jpg" alt="Une avalanche dévale un col enneigé" width="32%" />
+  <img src="./public/images/09-base-en-morceaux.jpg" alt="La base des mesas part en morceaux sous les bombes" width="32%" />
+</div>
+
+<div align="center">
+  <img src="./public/images/03-volcan.jpg" alt="Le dépôt au pied du volcan, la lave sur les quais" width="32%" />
+  <img src="./public/images/11-hautes-terres-en-feu.jpg" alt="Une vallée des Hautes-Terres en feu, cratères et incendies" width="32%" />
+  <img src="./public/images/12-baie-karstique.jpg" alt="La baie karstique et ses tours de roche" width="32%" />
 </div>
 
 ---
@@ -45,7 +59,7 @@
 
 - **[01 - Vision et cadrage produit](./docs/01-vision-et-produit.md)** - Promesse, piliers, boucle de jeu, jalons à critère de fin, journal de 39 décisions
 - **[02 - Piloter des agents IA](./docs/02-piloter-des-agents-ia.md)** - Règles écrites pour les agents, références d'abord, preuve par capture, plusieurs sessions en parallèle
-- **[03 - Technique](./docs/03-technique.md)** - Chaîne d'assets voxel, destruction, génération par graine, eau sur la carte graphique, 150 tests au pilote automatique
+- **[03 - Technique](./docs/03-technique.md)** - Chaîne d'assets voxel, destruction, génération par graine, eau sur la carte graphique, 203 tests au pilote automatique
 - **[04 - Mise sur le marché](./docs/04-mise-sur-le-marche.md)** - Étude de quinze pages Steam d'indés, prix, calendrier, déclaration d'IA, version web
 
 ---
@@ -89,7 +103,7 @@ Je n'ai pas écrit le code à la main. J'ai tenu le rôle de Product Owner et de
 | Pilotage d'agents IA | Règles du projet écrites pour les agents (`CLAUDE.md`, `AGENTS.md`), mémoire des retours, plusieurs sessions en parallèle, commits ligne à ligne |
 | Direction artistique | Planche de référence obligatoire avant chaque décor, comparaison avant / après, palette et couleurs réservées (magenta pour les tirs ennemis, interdit ailleurs) |
 | Ingénierie de jeu | Moteur voxel maison sur Unity 6 (maillage glouton, destruction par morceaux, débris instanciés), génération procédurale seedée, eau simulée en compute shader avec repli WebGL |
-| Qualité | 150 tests dans 63 fichiers, la plupart joués en vrai par un pilote automatique ; Unity piloté sans interface pour compiler, jouer et capturer |
+| Qualité | 203 tests dans 90 fichiers, la plupart joués en vrai par un pilote automatique ; Unity piloté sans interface pour compiler, jouer et capturer |
 | IA générative maîtrisée | Modèles 3D (Tripo3D) convertis en voxels par une chaîne Python, musiques (Suno), voix (synthèse vocale), portraits : tout choisi, corrigé et intégré à la main, rien de généré pendant la partie |
 | Mise sur le marché | Étude de quinze pages Steam d'indés qui ont marché, prix relevé chez les concurrents directs, calendrier aligné sur les festivals de Steam, version web en ligne |
 
@@ -97,9 +111,9 @@ Je n'ai pas écrit le code à la main. J'ai tenu le rôle de Product Owner et de
 
 ## En chiffres
 
-- **144 commits** du 16 au 22 novembre 2026 : du premier modèle voxel à une version jouable en ligne en une semaine
-- **~77 000 lignes** de C# dans 193 fichiers, plus une chaîne d'outils Python (voxélisation, interface, audio, captures)
-- **150 tests** dans 63 fichiers, dont 142 joués dans le moteur
+- **284 commits** du 16 au 28 novembre 2026 : du premier modèle voxel à une version jouable en ligne dès la première semaine
+- **~103 000 lignes** de C# dans 267 fichiers, plus une chaîne d'outils Python (voxélisation, interface, audio, captures)
+- **203 tests** dans 90 fichiers, dont 192 joués dans le moteur
 - **27 documents de conception**, environ 117 000 mots : GDD, bible des assets, génération, roguelite, combat, technique, UX, scénario, distribution, recherches
 - **39 décisions** tracées, **5 piliers**, **6 jalons**
 - **4 pays, 20 secteurs, 3 boss**, 2 appareils, coopération à deux
