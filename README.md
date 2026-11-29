@@ -48,9 +48,9 @@
 </div>
 
 <div align="center">
-  <img src="./public/images/03-volcan.jpg" alt="Le dépôt au pied du volcan, la lave sur les quais" width="32%" />
+  <img src="./public/images/03-petrolier.jpg" alt="Le pétrolier du Grand Port saute cuve par cuve, en boules de feu de cubes" width="32%" />
   <img src="./public/images/11-hautes-terres-en-feu.jpg" alt="Une vallée des Hautes-Terres en feu, cratères et incendies" width="32%" />
-  <img src="./public/images/12-baie-karstique.jpg" alt="La baie karstique et ses tours de roche" width="32%" />
+  <img src="./public/images/12-portiques.jpg" alt="Les portiques du terminal du Grand Port tombent en dominos" width="32%" />
 </div>
 
 ---
